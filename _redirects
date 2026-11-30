@@ -1,0 +1,19 @@
+# Cloudflare Pages: permanent redirects to Alpha Locks and Safe.
+# GitHub Pages ignores this file and serves the redirect pages instead.
+
+/ https://alphalockandsafe.com/service-areas/ 301
+/pages/services.html https://alphalockandsafe.com/services/ 301
+/pages/services https://alphalockandsafe.com/services/ 301
+/pages/service-areas.html https://alphalockandsafe.com/service-areas/ 301
+/pages/service-areas https://alphalockandsafe.com/service-areas/ 301
+/pages/about.html https://alphalockandsafe.com/about-us/ 301
+/pages/about https://alphalockandsafe.com/about-us/ 301
+/pages/faq.html https://alphalockandsafe.com/services/ 301
+/pages/faq https://alphalockandsafe.com/services/ 301
+/pages/contact.html https://alphalockandsafe.com/contact-us/ 301
+/pages/contact https://alphalockandsafe.com/contact-us/ 301
+/privacy-policy.html https://alphalockandsafe.com/privacy-policy/ 301
+/privacy-policy https://alphalockandsafe.com/privacy-policy/ 301
+/totallocksmithny.com/ https://alphalockandsafe.com/service-areas/ 301
+/totallocksmithny.com https://alphalockandsafe.com/service-areas/ 301
+/* https://alphalockandsafe.com/service-areas/ 301
